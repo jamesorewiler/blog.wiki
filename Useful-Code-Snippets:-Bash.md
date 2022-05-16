@@ -12,7 +12,8 @@ sudo xattr -rd com.apple.quarantine /Applications/example.app
 codesign -dr - /Applications/example.app
 
 
-## Load LaunchAgent Right Away
+
+### Load LaunchAgent Right Away
 
 ### Unload the LaunchAgent so it can be triggered on re-install
 /bin/launchctl asuser "${loggedInUserID}" /bin/launchctl unload -w "${launchAgentPath}"
