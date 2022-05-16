@@ -14,11 +14,11 @@ codesign -dr - /Applications/example.app
 
 ### Load LaunchAgent Right Away
 
-### Unload the LaunchAgent so it can be triggered on re-install
+#### Unload the LaunchAgent so it can be triggered on re-install
 /bin/launchctl asuser "${loggedInUserID}" /bin/launchctl unload -w "${launchAgentPath}"
 
-### Kill Nudge just in case (say someone manually opens it and not launched via LaunchAgent
+#### Kill Nudge just in case (say someone manually opens it and not launched via LaunchAgent
 /usr/bin/killall Nudge
 
-### Load the LaunchAgent
+#### Load the LaunchAgent
 /bin/launchctl asuser "${loggedInUserID}" /bin/launchctl load -w "${launchAgentPath}"
