@@ -22,3 +22,6 @@ codesign -dr - /Applications/example.app
 
 #### Load the LaunchAgent
 /bin/launchctl asuser "${loggedInUserID}" /bin/launchctl load -w "${launchAgentPath}"
+
+### Redirect standard out to another file
+command > /var/tmp/macOSinstall.log
