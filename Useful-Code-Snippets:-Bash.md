@@ -1,4 +1,4 @@
-#### This is a collection of useful Bash snippets I've come across.
+## This is a collection of useful Bash snippets I've come across.
 
 ### Get real local account name... not any alias' that may exist
 currentuser=`/bin/ls -l /dev/console | /usr/bin/awk '{ print $3 }'`
@@ -12,13 +12,13 @@ sudo xattr -rd com.apple.quarantine /Applications/example.app
 codesign -dr - /Applications/example.app
 
 
-### Load LaunchAgent Right Away
+## Load LaunchAgent Right Away
 
-# Unload the LaunchAgent so it can be triggered on re-install
+### Unload the LaunchAgent so it can be triggered on re-install
 /bin/launchctl asuser "${loggedInUserID}" /bin/launchctl unload -w "${launchAgentPath}"
 
-# Kill Nudge just in case (say someone manually opens it and not launched via LaunchAgent
+### Kill Nudge just in case (say someone manually opens it and not launched via LaunchAgent
 /usr/bin/killall Nudge
 
-# Load the LaunchAgent
+### Load the LaunchAgent
 /bin/launchctl asuser "${loggedInUserID}" /bin/launchctl load -w "${launchAgentPath}"
