@@ -11,8 +11,7 @@ sudo xattr -rd com.apple.quarantine /Applications/example.app
 ### Get codesign for an app
 codesign -dr - /Applications/example.app
 
-
-
+\n\n
 ### Load LaunchAgent Right Away
 
 ### Unload the LaunchAgent so it can be triggered on re-install
